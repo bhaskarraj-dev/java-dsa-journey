@@ -6,7 +6,7 @@ public class StringExample {
         System.out.println(personalized);
     }
     static String myGreet(String name){
-        String message = "Hello" +name;
+        String message = "Hello " +name;
         return message;
     }
     static String greet(){
